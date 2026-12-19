@@ -2168,4 +2168,3 @@ Possible permissions given to AMI users
   * List of rights and their meaning
 
 Alias of `Enum['all', 'system', 'call', 'log', 'verbose', 'agent', 'user', 'config', 'command', 'dtmf', 'reporting', 'cdr', 'dialplan', 'originate', 'agi', 'cc', 'aoc']`
-
